@@ -41,6 +41,7 @@ Le choix de la problématique, des sources, des méthodes de collecte, des trait
 - Backend Flask + Web Services
 - Frontend interactif
 - Visualisations de données
+- **Assistants IA**. Les prompts IA utilisés doivent obligatoirement se trouver dans un dossier nommé "prompts", en mentionnant le nom et la version du LLM utilisé.
 
 ### 2️⃣ Fichier README.md (obligatoire)
 À placer à la racine du dépôt, il doit contenir :
